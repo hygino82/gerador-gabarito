@@ -122,8 +122,17 @@ def questao9(t:int):
 
     
 def questao10(t:int):
+    l = t + 7
+    soma = 6 * l
+    st = l * l * sqrt(3)
     print('Questão 10')
-    print(f'{t}')     
+    print('Letra A')
+    print(f'S = 6 * {l}')
+    print(f'S = {soma}')
+    print('Letra B')
+    print(f'St = {l}^2 * raiz(3)')
+    print(f'St = {l*l} * raiz(3)')
+    print(f'St = {st:.5f}')     
 
 
 def resolverQuestoes(t:int):
@@ -142,6 +151,8 @@ def resolverQuestoes(t:int):
     questao7(t)
     linha()
     questao9(t)
+    linha()
+    questao10(t)
     
     
 resolverQuestoes(10)
