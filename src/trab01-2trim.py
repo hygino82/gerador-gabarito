@@ -12,8 +12,8 @@ def questao1(t:int):
     st = 2 * (a * b + a * c + b * c)
     print('Questão #1')
     print('Letra A')
-    print(f'St =2 * ({a}*{b} + {a}*{c} + {b}*{c})')
-    print(f'St =2 * ({a*b} + {a*c} + {b*c})')
+    print(f'St = 2 * ({a}*{b} + {a}*{c} + {b}*{c})')
+    print(f'St = 2 * ({a*b} + {a*c} + {b*c})')
     print(f'St = 2 * {a*b+a*c+b*c}')
     print(f'St = {st}')
     
@@ -100,10 +100,13 @@ def questao7(t:int):
     g = sqrt(r * r + h * h)
     sl = 3.14 * r * g
     print('Questão #7')
+    print('Letra A')
     print(f'g = raiz({r} + {h})')
     print(f'g = raiz({r*r} + {h*h})')
     print(f'g = raiz({r**2 + h**2})')
     print(f'g = {g:.5f}')
+    print('Letra B')
+    print(f'Sl = {sl:5f}')
 
 
 def questao9(t:int):
@@ -116,7 +119,7 @@ def questao9(t:int):
     print(f'Sb = {l}^2 * raiz(3) / 4')
     print(f'Sb = {l*l} * raiz(3) / 4') 
     print(f'Sb = {sb:.5f}')
-    print('Letra b') 
+    print('Letra B') 
     print(f'V = {sb:.5f} * {h}') 
     print(f'V = {v:.5f}') 
 
